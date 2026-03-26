@@ -1,0 +1,42 @@
+.container {
+  padding: 5px;
+  margin: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  border: 2px;
+  border-radius: 5px;
+  display : flex;
+  justify-content : center;
+  gap : 10px;
+}
+
+.start {
+  background-color: green;
+  color: white;
+}
+
+.stop {
+  background-color: red;
+  color: white;
+}
+
+.reset {
+  background-color: gray;
+  color: white;
+}
+ 
+
+.App {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  
+  width : 500px;
+  border : 5px solid black;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+ 
+}
